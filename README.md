@@ -7,16 +7,18 @@ Reproduction for [unovue/shadcn-vue#2047](https://github.com/unovue/shadcn-vue/i
 1. from the repo root with `--cwd app`
 2. from inside `app/`, without `--cwd`
 
-Both packages are pinned in `package.json` and `package-lock.json`; the script downloads nothing else and works on macOS, Linux and Windows.
+Both packages are pinned in `package.json` and `pnpm-lock.yaml`; the script downloads nothing else and works on macOS, Linux and Windows.
 
 ## Run
 
+Requires [pnpm](https://pnpm.io) (the version is pinned in `package.json`'s `packageManager` field).
+
 ```sh
-npm install
-npm run repro
+pnpm install
+pnpm repro
 ```
 
-To try another version: `npm install -D shadcn-vue@<version>`, then `npm run repro`.
+To try another version: `pnpm add -D shadcn-vue@<version>`, then `pnpm repro`.
 
 ## Expected
 
