@@ -1,8 +1,13 @@
 {
   "name": "shadcn-vue-mcp-cwd-repro",
   "private": true,
+  "type": "module",
   "description": "Reproduction for unovue/shadcn-vue#2047: shadcn-vue mcp --cwd is ignored",
   "scripts": {
-    "repro": "sh repro.sh"
+    "repro": "node repro.mjs"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "shadcn-vue": "2.9.0"
   }
 }
