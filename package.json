@@ -1,0 +1,8 @@
+{
+  "name": "shadcn-vue-mcp-cwd-repro",
+  "private": true,
+  "description": "Reproduction for unovue/shadcn-vue#2047: shadcn-vue mcp --cwd is ignored",
+  "scripts": {
+    "repro": "sh repro.sh"
+  }
+}
